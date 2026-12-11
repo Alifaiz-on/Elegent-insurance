@@ -1,0 +1,15 @@
+:root{--navy:#0b2347;--navy2:#12315f;--gold:#d4a83a;--ink:#1c2433;--bg:#f6f7fa}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,Segoe UI,Arial,sans-serif;color:var(--ink);background:#fff}
+a{color:var(--navy2)}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}.narrow{max-width:760px;padding:40px 20px}
+.site-header{background:var(--navy);position:sticky;top:0;z-index:5}.nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:10px 20px}
+.logo img{height:56px;display:block}.nav nav{margin-left:auto;display:flex;gap:18px}.nav nav a{color:#fff;text-decoration:none}.nav nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);padding:12px 22px;border-radius:6px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn.small{padding:8px 14px}.btn.ghost{background:transparent;color:#fff;border:2px solid var(--gold)}
+.hero{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding:80px 0}.hero h1{font-size:48px;margin:0;text-transform:uppercase}.hero h2{color:var(--gold);margin:4px 0 16px;text-transform:uppercase}
+.sec{color:var(--navy);margin:48px 0 20px;border-bottom:3px solid var(--gold);display:inline-block;padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card{background:var(--bg);border-left:4px solid var(--gold);padding:18px;border-radius:6px}.card h3{margin:0 0 6px;color:var(--navy)}
+.band{background:var(--bg);margin-top:40px;padding-bottom:40px}.tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px}.tags li{background:var(--navy);color:#fff;padding:8px 16px;border-radius:20px}
+.form{display:grid;gap:14px}.form label{display:grid;gap:4px;font-weight:600}.form input,.form select,.form textarea{padding:10px;border:1px solid #b9c0cc;border-radius:6px;font:inherit}
+.consent label{display:flex;gap:10px;font-weight:400;font-size:14px;align-items:flex-start}.consent input{margin-top:4px;width:auto}.ok{color:#146c2e;font-weight:700}
+.site-footer{background:var(--navy);color:#cfd6e4;margin-top:60px;padding-top:30px}.site-footer a{color:var(--gold)}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}.flogo{height:60px}.site-footer h4{color:#fff;margin:0 0 8px}.copy{padding:20px;font-size:13px;border-top:1px solid #29406a;margin-top:20px}
+.legal h2{color:var(--navy);margin-top:28px}
